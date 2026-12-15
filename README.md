@@ -60,10 +60,12 @@ La primera execució necessita connexió a Internet per descarregar les dades. E
 
 ## Fonts de dades
 
-- Global SDG Indicators Database (UNSD), a través de l'API oficial: https://unstats.un.org/SDGAPI/swagger/
-- ERA5 agregat per país, Climate Change Knowledge Portal (Banc Mundial): https://climateknowledgeportal.worldbank.org
-- EDGAR, informe 2025 (Centre Comú de Recerca de la Comissió Europea): https://edgar.jrc.ec.europa.eu/report_2025
-- World Development Indicators (Banc Mundial), PIB per càpita en PPA (NY.GDP.PCAP.PP.KD): https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD
+* United Nations Statistics Division. SDG indicators database [Internet]. Nova York: United Nations. Disponible a: https://unstats.un.org/sdgs/indicators/database/archive
+* United Nations Statistics Division. SDG API [Internet]. Nova York: United Nations. Disponible a: https://unstats.un.org/SDGAPI/swagger/
+* Hersbach H, Bell B, Berrisford P, Hirahara S, Horányi A, Muñoz-Sabater J, et al. The ERA5 global reanalysis. Q J R Meteorol Soc. 2020;146(730):1999-2049. DOI:10.1002/qj.3803
+* World Bank Group. Climate Change Knowledge Portal: ERA5 0.25-degree collection [Internet]. Washington DC: World Bank. Disponible a: https://worldbank.github.io/climateknowledgeportal/docs/collections/era5-x0.25.html
+* European Commission, Joint Research Centre. EDGAR: GHG emissions of all world countries, 2025 report [Internet]. Ispra: JRC; 2025. Disponible a: https://edgar.jrc.ec.europa.eu/report_2025
+* World Bank. GDP per capita, PPP (constant 2021 international $) (NY.GDP.PCAP.PP.KD) [Internet]. Washington DC: World Bank. Disponible a: https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD
 
 ## Autor
 
