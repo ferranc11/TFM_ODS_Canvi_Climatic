@@ -1,0 +1,5 @@
+versio,model,mtry,min.node.size,RMSE_validacio,max_depth,eta,min_child_weight,nrounds
+logaritmica,Random forest,8,20,0.6667018405162372,NA,NA,NA,NA
+logaritmica,XGBoost,NA,NA,0.6684496864246613,2,0.03,5,200
+original,Random forest,4,20,283.16060620132924,NA,NA,NA,NA
+original,XGBoost,NA,NA,282.9623094289769,3,0.03,5,200

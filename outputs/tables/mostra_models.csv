@@ -1,0 +1,17 @@
+indicador,conjunt,estats,obs_entrenament,obs_prova
+renovables,imputades,177,2470,708
+intensitat_energetica,imputades,177,2470,708
+consum_material_pc,imputades,176,2446,704
+estres_hidric,imputades,169,2358,676
+eficiencia_aigua,imputades,160,2229,640
+aigua_superficial_var,imputades,172,2400,688
+clorofila_desviacio,imputades,136,1875,539
+arees_marines_protegides,imputades,133,1854,532
+renovables,sense_imputar,177,2470,708
+intensitat_energetica,sense_imputar,177,2470,708
+consum_material_pc,sense_imputar,176,2436,704
+estres_hidric,sense_imputar,169,2331,676
+eficiencia_aigua,sense_imputar,160,2135,640
+aigua_superficial_var,sense_imputar,172,2400,688
+clorofila_desviacio,sense_imputar,136,1863,534
+arees_marines_protegides,sense_imputar,133,1854,532

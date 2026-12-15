@@ -1,0 +1,13 @@
+variable,serie,indicador,tipus,n_estats,any_min,any_max,cobertura_pct,max_files
+combustibles_nets,EG_EGY_CLEAN,7.1.2,control,192,2000,2023,99.5,1
+electricitat,EG_ACS_ELEC,7.1.1,control,193,2000,2023,99.5,1
+defecacio_aire_lliure,SH_SAN_DEFECT,6.2.1,control,192,2000,2023,95.9,1
+aigua_potable,SH_H2O_SAFE,6.1.1,control,137,2000,2023,70.3,1
+intensitat_energetica,EG_EGY_PRIM,7.3.1,principal,191,2000,2023,98.6,1
+renovables,EG_FEC_RNEW,7.2.1,principal,191,2000,2023,98.6,1
+consum_material_pc,EN_MAT_DOMCMPC,12.2.2,principal,192,2000,2022,94.6,1
+estres_hidric,ER_H2O_STRESS,6.4.2,principal,177,2000,2023,88.9,1
+eficiencia_aigua,ER_H2O_WUEYST,6.4.1,principal,168,2000,2023,79,1
+arees_marines_protegides,ER_MRN_MPA,14.5.1,principal,142,2000,2023,73.6,1
+aigua_superficial_var,EN_LKRV_PWAC,6.6.1,principal,188,2005,2022,73.1,1
+clorofila_desviacio,EN_MAR_CHLDEV,14.1.1,principal,150,2005,2022,57.1,1

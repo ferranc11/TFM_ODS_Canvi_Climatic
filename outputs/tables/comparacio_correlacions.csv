@@ -1,0 +1,65 @@
+indicador,explicativa,rho,n,tipus
+renovables,anomalia_temperatura,-0.03,3438,totes les observacions
+renovables,anomalia_precipitacio,0.03,3438,totes les observacions
+renovables,ghg_pc,-0.65,3276,totes les observacions
+renovables,log_pib_pc,-0.61,3304,totes les observacions
+intensitat_energetica,anomalia_temperatura,0.03,3438,totes les observacions
+intensitat_energetica,anomalia_precipitacio,0.06,3438,totes les observacions
+intensitat_energetica,ghg_pc,-0.04,3276,totes les observacions
+intensitat_energetica,log_pib_pc,0.29,3304,totes les observacions
+consum_material_pc,anomalia_temperatura,-0.06,3446,totes les observacions
+consum_material_pc,anomalia_precipitacio,-0.01,3446,totes les observacions
+consum_material_pc,ghg_pc,-0.71,3248,totes les observacions
+consum_material_pc,log_pib_pc,-0.69,3294,totes les observacions
+estres_hidric,anomalia_temperatura,-0.05,3186,totes les observacions
+estres_hidric,anomalia_precipitacio,0.08,3186,totes les observacions
+estres_hidric,ghg_pc,-0.23,3132,totes les observacions
+estres_hidric,log_pib_pc,-0.2,3070,totes les observacions
+eficiencia_aigua,anomalia_temperatura,0.06,3013,totes les observacions
+eficiencia_aigua,anomalia_precipitacio,0.01,3013,totes les observacions
+eficiencia_aigua,ghg_pc,0.51,2959,totes les observacions
+eficiencia_aigua,log_pib_pc,0.68,2905,totes les observacions
+aigua_superficial_var,anomalia_temperatura,0.14,3384,totes les observacions
+aigua_superficial_var,anomalia_precipitacio,-0,3384,totes les observacions
+aigua_superficial_var,ghg_pc,0.09,3186,totes les observacions
+aigua_superficial_var,log_pib_pc,0.12,3232,totes les observacions
+clorofila_desviacio,anomalia_temperatura,0.11,2620,totes les observacions
+clorofila_desviacio,anomalia_precipitacio,-0.05,2620,totes les observacions
+clorofila_desviacio,ghg_pc,-0.03,2512,totes les observacions
+clorofila_desviacio,log_pib_pc,-0.03,2504,totes les observacions
+arees_marines_protegides,anomalia_temperatura,0.13,2556,totes les observacions
+arees_marines_protegides,anomalia_precipitacio,0.02,2556,totes les observacions
+arees_marines_protegides,ghg_pc,0.17,2484,totes les observacions
+arees_marines_protegides,log_pib_pc,0.22,2458,totes les observacions
+renovables,anomalia_temperatura,0.04,3438,within
+renovables,anomalia_precipitacio,0.05,3438,within
+renovables,ghg_pc,-0.41,3276,within
+renovables,log_pib_pc,-0.22,3304,within
+intensitat_energetica,anomalia_temperatura,0.06,3438,within
+intensitat_energetica,anomalia_precipitacio,0.05,3438,within
+intensitat_energetica,ghg_pc,-0.21,3276,within
+intensitat_energetica,log_pib_pc,0.37,3304,within
+consum_material_pc,anomalia_temperatura,-0.03,3446,within
+consum_material_pc,anomalia_precipitacio,0.02,3446,within
+consum_material_pc,ghg_pc,-0.27,3248,within
+consum_material_pc,log_pib_pc,-0.35,3294,within
+estres_hidric,anomalia_temperatura,-0.02,3186,within
+estres_hidric,anomalia_precipitacio,0.01,3186,within
+estres_hidric,ghg_pc,0.25,3132,within
+estres_hidric,log_pib_pc,0.07,3070,within
+eficiencia_aigua,anomalia_temperatura,0.05,3013,within
+eficiencia_aigua,anomalia_precipitacio,0.01,3013,within
+eficiencia_aigua,ghg_pc,-0.29,2959,within
+eficiencia_aigua,log_pib_pc,0.03,2905,within
+aigua_superficial_var,anomalia_temperatura,0.04,3384,within
+aigua_superficial_var,anomalia_precipitacio,-0.01,3384,within
+aigua_superficial_var,ghg_pc,-0.22,3186,within
+aigua_superficial_var,log_pib_pc,-0.04,3232,within
+clorofila_desviacio,anomalia_temperatura,0.12,2620,within
+clorofila_desviacio,anomalia_precipitacio,-0.07,2620,within
+clorofila_desviacio,ghg_pc,-0,2512,within
+clorofila_desviacio,log_pib_pc,0.01,2504,within
+arees_marines_protegides,anomalia_temperatura,0.06,2556,within
+arees_marines_protegides,anomalia_precipitacio,-0.01,2556,within
+arees_marines_protegides,ghg_pc,-0.12,2484,within
+arees_marines_protegides,log_pib_pc,-0.02,2458,within

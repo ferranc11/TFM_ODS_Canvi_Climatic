@@ -1,0 +1,13 @@
+serie,indicador,ods,variable,tipus,sentit
+EG_FEC_RNEW,7.2.1,7,renovables,principal,1
+EG_EGY_PRIM,7.3.1,7,intensitat_energetica,principal,-1
+EN_MAT_DOMCMPC,12.2.2,12,consum_material_pc,principal,-1
+ER_H2O_STRESS,6.4.2,6,estres_hidric,principal,-1
+ER_H2O_WUEYST,6.4.1,6,eficiencia_aigua,principal,1
+EN_LKRV_PWAC,6.6.1,6,aigua_superficial_var,principal,1
+EN_MAR_CHLDEV,14.1.1,14,clorofila_desviacio,principal,-1
+ER_MRN_MPA,14.5.1,14,arees_marines_protegides,principal,1
+SH_H2O_SAFE,6.1.1,6,aigua_potable,control,1
+SH_SAN_DEFECT,6.2.1,6,defecacio_aire_lliure,control,-1
+EG_ACS_ELEC,7.1.1,7,electricitat,control,1
+EG_EGY_CLEAN,7.1.2,7,combustibles_nets,control,1
